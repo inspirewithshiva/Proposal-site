@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cute Proposal 💕</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffb3ba, #ffdfba);
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        h1 {
+            color: #ff69b4;
+            font-size: 2.5em;
+        }
+        p {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        .heart {
+            font-size: 3em;
+            color: #ff1493;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        button {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background: #ff1493;
+        }
+        #proposal {
+            display: none;
+            margin-top: 20px;
+        }
+        #response {
+            display: none;
+            font-size: 1.5em;
+            margin-top: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hey Ruth, I Have Something Special to Ask You! 💖</h1>
+    <p>Click the button below for a cute surprise...</p>
+    <div class="heart">❤️</div>
+    <button onclick="revealProposal()">Reveal My Heart</button>
+    <div id="proposal">
+        <p>Will you be my girlfriend? Let's make some amazing memories together! 💕</p>
+        <img src="https://via.placeholder.com/300x200/ff69b4/ffffff?text=Your+Photo+Here" alt="Cute couple photo">
+        <p>I love you more than words can say! 😘</p>
+        <button onclick="respondYes()">Yes! 💖</button>
+        <button onclick="respondNo()">No 😢</button>
+    </div>
+    <div id="response"></div>
+
+    <script>
+        function revealProposal() {
+            document.getElementById('proposal').style.display = 'block';
+        }
+        function respondYes() {
+            document.getElementById('response').innerHTML = '<p>Yay! You just made me the happiest person! ❤️❤️❤️ Let\'s go on our first date soon! 😍</p>';
+            document.getElementById('response').style.display = 'block';
+            document.getElementById('response').style.color = '#ff69b4';
+        }
+        function respondNo() {
+            document.getElementById('response').innerHTML = '<p>Aww, are you sure? Maybe I can change your mind with more cuteness! 🥺💕</p>';
+            document.getElementById('response').style.display = 'block';
+            document.getElementById('response').style.color = '#8b0000';
+        }
+    </script>
+</body>
+</html>
